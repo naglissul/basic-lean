@@ -1,0 +1,10 @@
+name = "basic-nats"
+version = "0.1.0"
+defaultTargets = ["basic-nats"]
+
+[[lean_lib]]
+name = "BasicNats"
+
+[[lean_exe]]
+name = "basic-nats"
+root = "Main"
