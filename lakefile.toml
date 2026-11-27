@@ -1,0 +1,10 @@
+name = "basic-lean"
+version = "1.0.0"
+defaultTargets = ["basic-lean"]
+
+[[lean_lib]]
+name = "BasicNats"
+
+[[lean_exe]]
+name = "basic-lean"
+root = "Main"
